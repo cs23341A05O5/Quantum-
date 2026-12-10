@@ -1,0 +1,22 @@
+20 Quantum Gate Practice Questions – Set 2
+
+1. Start with |0⟩. Apply X followed by H. What measurement probabilities do you expect?
+2. Start with |0⟩. Apply H followed by Z. What are the measurement probabilities?
+3. Apply S gate twice to |0⟩. What is the final measurement result?
+4. Apply H, then X, then H to an initial |0⟩. What is the final state?
+5. Apply Y gate to an initial |0⟩. What is the final measurement result?
+6. Apply RX(π) to |0⟩. What measurement result do you expect?
+7. Apply RY(π/2) to |0⟩. What are the probabilities of measuring 0 and 1?
+8. Apply RZ(π) followed by H to |0⟩. What are the measurement probabilities?
+9. Apply SX gate twice to |0⟩. What is the final measurement result?
+10. Apply T, then H, then T to |0⟩. What measurement probabilities are possible?
+11. Prepare two qubits in |00⟩. Apply X to the first qubit. What is the final state?
+12. Prepare |00⟩. Apply X to the second qubit and then Z to the first. What is the final state?
+13. Prepare |10⟩ and apply CNOT with q[0] as control and q[1] as target. What is the output?
+14. Prepare |00⟩ and apply CNOT with q[0] as control and q[1] as target. Does the target change?
+15. Apply H to both qubits, then CZ. What measurement outcomes can occur?
+16. Prepare |10⟩ and apply SWAP. What is the final state?
+17. Create a Bell state using H on q[0] and CNOT from q[0] to q[1]. Which outcomes are possible?
+18. Create the Bell state (|00⟩ − |11⟩)/√2. Which measurement outcomes are possible?
+19. Create a three-qubit GHZ state using H and two CNOT gates. What outcomes are possible?
+20. Prepare |110⟩ and apply a Toffoli gate with q[0] and q[1] as controls and q[2] as target. What is the final state?
